@@ -15,7 +15,7 @@ Enable readers to understand, reason about and operate the system without recons
 
 **Progressive disclosure.** Organize knowledge from conceptual understanding to precise operational reference. Preserve meaningful distinctions, exceptions and constraints at the appropriate depth.
 
-**Representation.** Match the form to the knowledge: prose for explanation, tables for comparison and lookup, diagrams for relationships and flows. Compose `show-me` where useful.
+**Representation.** Match the form to the knowledge: prose for explanation, tables for comparison and lookup, diagrams for relationships and flows. Compose `concretize` where useful.
 
 **Knowledge ownership.** Give each subject an authoritative home. Reference existing knowledge rather than duplicate it. Distinguish intended behavior, observed behavior, constraints, defects and proposals.
 

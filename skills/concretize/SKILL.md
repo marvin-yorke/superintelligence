@@ -1,9 +1,9 @@
 ---
-name: show-me
+name: concretize
 description: Make complex or abstract ideas tangible through representations, examples and demonstrations that improve the recipient's understanding.
 ---
 
-# Show Me
+# Concretize
 
 Exercise Theory of Mind. Make the subject tangible rather than relying solely on abstract explanation.
 
